@@ -1,0 +1,66 @@
+name: attendance_app
+description: "Aplikasi Absensi Selfie Modern dengan Face Detection, Liveness & Lokasi Real-time"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # === UI & Animasi Premium ===
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1                # WAJIB BUAT TAMPILAN MEWAH
+  animated_text_kit: ^4.2.2            # Typewriter di Splash Screen
+  lottie: ^3.3.1                       # Kalau mau tambah animasi JSON
+  shimmer: ^3.0.0                      # Shimmer effect (Coming Soon)
+  dotted_border: ^3.1.0
+
+  # === Camera & Image ===
+  camera: ^0.11.0+2
+  image_picker: ^1.1.2
+
+  # === Location ===
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+
+  # === Firebase (Versi Terbaru & Stabil 2025) ===
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+
+  # === Face Detection + Liveness (Anti-Spoofing) ===
+  google_mlkit_face_detection: ^0.13.1
+  google_mlkit_selfie_segmentation: ^0.10.0   # Liveness check (anti foto/print)
+
+  # === Utils & Storage ===
+  intl: ^0.20.1
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # === Assets (Pastikan folder ada!) ===
+  assets:
+    - assets/images/
+    - assets/raw/
+    - assets/raw/face_id_ring.json        # Lottie fingerprint animation (opsional)
+
+  # === Fonts (Opsional — Kalau mau custom font) ===
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700

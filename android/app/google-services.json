@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "307339993482",
+    "project_id": "attendance-app-a405c",
+    "storage_bucket": "attendance-app-a405c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307339993482:android:90139e2b9b27fc12abe873",
+        "android_client_info": {
+          "package_name": "com.idn.attendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsK8Sxns_-XZAYl8gAjkRZQ-9AzN4TF_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307339993482:android:4bf5e2f60a589799abe873",
+        "android_client_info": {
+          "package_name": "com.nufail.attendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsK8Sxns_-XZAYl8gAjkRZQ-9AzN4TF_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
